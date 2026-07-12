@@ -23,7 +23,7 @@ class circle(Shape):
         return 3.14 * self.radius * self.radius
     
 rect = rectangle(5, 10)
-print("Are of rectangle:", rect.area)
+print("Area of rectangle:", rect.area())
 
 circ = circle(7)
-print("Are of circle:", circ.area)
+print("Area of circle:", circ.area())
